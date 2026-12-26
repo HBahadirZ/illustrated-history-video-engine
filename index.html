@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:"Fell";src:url("assets/fonts/FellRoman.ttf");font-style:normal}
+@font-face{font-family:"Fell";src:url("assets/fonts/FellItalic.ttf");font-style:italic}
+@font-face{font-family:"FellSC";src:url("assets/fonts/FellSC.ttf")}
+@font-face{font-family:"Garamond";src:url("assets/fonts/Garamond.ttf");font-weight:400 800;font-style:normal}
+@font-face{font-family:"Garamond";src:url("assets/fonts/GaramondItalic.ttf");font-weight:400 800;font-style:italic}
+@font-face{font-family:"Cinzel";src:url("assets/fonts/Cinzel.ttf");font-weight:400 900}
+@font-face{font-family:"Amiri";src:url("assets/fonts/Amiri.ttf");font-weight:400}
+@font-face{font-family:"Amiri";src:url("assets/fonts/AmiriBold.ttf");font-weight:700}
+@font-face{font-family:"AmiriQuran";src:url("assets/fonts/AmiriQuran.ttf")}
+@font-face{font-family:"FrankRuhl";src:url("assets/fonts/FrankRuhl.ttf");font-weight:300 900}
+@font-face{font-family:"Uncial";src:url("assets/fonts/Uncial.ttf")}
+html,body{margin:0;background:#000;overflow:hidden}
+canvas{display:block}
+</style></head>
+<body><canvas id="c" width="1920" height="1080"></canvas>
+<script src="lib/d3geo.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/icons_gi.js"></script>
+<script src="src/core.js"></script>
+<script src="src/maps.js"></script>
+<script src="src/shared.js"></script>
+<script src="src/part1.js"></script>
+<script src="src/part2.js"></script>
+<script>V.init().catch(e=>{window.V.error=String(e&&e.stack||e);});</script>
+</body></html>
