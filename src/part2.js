@@ -520,7 +520,7 @@
     const c = sc.cues; V.bg(ctx);
     // tinted halves
     ctx.save(); ctx.fillStyle = 'rgba(53,99,92,0.075)'; ctx.fillRect(0, 0, W / 2, H); ctx.fillStyle = 'rgba(142,51,32,0.06)'; ctx.fillRect(W / 2, 0, W / 2, H); ctx.restore();
-    V.border(ctx); V.heading(ctx, 'Two Lenses');
+    V.border(ctx); V.heading(ctx, 'Two Perspectives');
     const dv = ep(t, -0.4, 1.4, E.io2);
     ctx.save(); ctx.strokeStyle = C.ink2; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(W / 2 - 5, 150); ctx.lineTo(W / 2 - 5, 150 + 880 * dv); ctx.moveTo(W / 2 + 5, 150); ctx.lineTo(W / 2 + 5, 150 + 880 * dv); ctx.stroke(); ctx.restore();
     // left: helix

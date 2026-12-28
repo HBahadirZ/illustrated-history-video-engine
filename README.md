@@ -1,4 +1,4 @@
-# TwoLenses video engine
+# Illustrated history video engine
 
 The code that drew the visuals for **"Why Did Humanity Leave Home?"**. Every frame is drawn
 with code in a headless web browser, then the frames are joined into an MP4 with ffmpeg.
